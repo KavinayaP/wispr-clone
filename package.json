@@ -1,0 +1,12 @@
+{
+  "name": "wispr-clone",
+  "version": "1.0.0",
+  "description": "This project is a prototype implementation of a Wispr-like voice-to-text desktop application.\r The objective of this assignment is to demonstrate learning speed, problem-solving ability,\r and a structured approach to building a system using unfamiliar technologies.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
